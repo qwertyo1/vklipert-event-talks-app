@@ -1,0 +1,164 @@
+/* THE ULTIMATE 2000s CSS */
+
+body {
+    background-color: #008080; /* Classic Teal */
+    font-family: "Comic Sans MS", "Arial", sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: black;
+}
+
+.desktop {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.window-manager {
+    background-color: #c0c0c0; /* Classic Grey */
+    border: 3px outset #fff;
+    box-shadow: 2px 2px 0 #000;
+    width: 90%;
+    max-width: 800px;
+    padding: 2px;
+}
+
+.title-bar {
+    background: linear-gradient(90deg, #000080, #1084d0); /* Classic Blue Gradient */
+    padding: 3px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.title-bar-text {
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.title-bar-controls button {
+    width: 16px;
+    height: 14px;
+    background-color: #c0c0c0;
+    border: 1px outset #fff;
+    margin-left: 2px;
+    cursor: pointer;
+}
+
+header {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 2px inset #fff;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 24px;
+    color: #ff0000; /* Bright Red */
+    text-shadow: 2px 2px #ffff00; /* Yellow Shadow */
+}
+
+.search-container {
+    background-color: #dfdfdf;
+    border: 2px inset #fff;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+input[type="text"] {
+    border: 2px inset #808080;
+    padding: 5px;
+    font-family: "Courier New", monospace;
+}
+
+#search-btn {
+    background-color: #c0c0c0;
+    border: 2px outset #fff;
+    padding: 2px 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#search-btn:active {
+    border: 2px inset #fff;
+}
+
+.loading {
+    padding: 50px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    color: #0000ff;
+}
+
+.talk-card {
+    background-color: #ffffff;
+    border: 3px outset #c0c0c0;
+    margin: 15px;
+    padding: 10px;
+}
+
+.talk-card.lunch {
+    background-color: #ffff00; /* Bright Yellow for Lunch */
+    border: 3px dashed #ff0000;
+}
+
+.talk-card h2 {
+    margin-top: 0;
+    color: #000080;
+    border-bottom: 1px solid #000;
+}
+
+.talk-card .time {
+    font-weight: bold;
+    color: #008000;
+}
+
+.talk-card .speakers {
+    font-style: italic;
+    color: #800080;
+}
+
+.talk-card .categories {
+    margin: 5px 0;
+}
+
+.category-tag {
+    background-color: #0000ff;
+    color: white;
+    padding: 2px 5px;
+    font-size: 10px;
+    margin-right: 5px;
+    border: 1px outset #fff;
+}
+
+.status-bar {
+    display: flex;
+    background-color: #c0c0c0;
+    border: 1px inset #fff;
+    margin-top: 10px;
+}
+
+.status-bar-field {
+    border: 1px inset #fff;
+    margin: 0;
+    padding: 2px 5px;
+    font-size: 11px;
+    flex: 1;
+}
+
+/* Animations for that 2000s feel */
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+.blink {
+    animation: blink 1s infinite;
+}
